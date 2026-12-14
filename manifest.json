@@ -1,11 +1,11 @@
 {
-    "name": "yds_pro",
-    "short_name": "yds_pro",
+    "name": "YDS Master Pro",
+    "short_name": "YDS Master Pro",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0b2a6b",
+    "theme_color": "#1d4ed8",
+    "description": "YDS ve YÖKDİL sınavlarına hazırlık: kelime kartları, soru bankası, deneme sınavları ve hata defteri.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
