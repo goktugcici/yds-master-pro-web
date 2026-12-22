@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-22 19:40:19_  ·  branch: `claude/intelligent-faraday-96m8un`
+_Updated: 2026-12-22 19:43:57_  ·  branch: `claude/intelligent-faraday-96m8un`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+e9cac70 Update anchor session state checkpoint
 9973205 Update anchor session state checkpoint
 4c69d5f Update anchor session state checkpoint
 e79b6a1 Add anchor session state checkpoint
@@ -22,7 +23,6 @@ e79b6a1 Add anchor session state checkpoint
 17723e6 Remove paywall, add icon and legal pages
 0bb2c79 Fix base href for GitHub Pages
 980dc7f Rebuild for jsDelivr base href
-81dda1d Add Pages workflow
 ```
 
 ## Resume
