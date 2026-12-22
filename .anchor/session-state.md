@@ -1,19 +1,21 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-15 17:27:03_  ·  branch: `claude/intelligent-faraday-96m8un`
+_Updated: 2026-12-22 19:38:38_  ·  branch: `claude/intelligent-faraday-96m8un`
 
 ## Uncommitted changes
 ```
-?? .anchor/
+ M .anchor/session-state.md
 ```
 
 Diff stat:
 ```
-
+ .anchor/session-state.md | 21 ++-------------------
+ 1 file changed, 2 insertions(+), 19 deletions(-)
 ```
 
 ## Recent commits
 ```
+e79b6a1 Add anchor session state checkpoint
 9384681 Add loading screen, branded PWA icons and title
 17723e6 Remove paywall, add icon and legal pages
 0bb2c79 Fix base href for GitHub Pages
