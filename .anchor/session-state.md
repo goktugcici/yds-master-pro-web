@@ -1,6 +1,6 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-22 19:40:13_  ·  branch: `claude/intelligent-faraday-96m8un`
+_Updated: 2026-12-22 19:40:19_  ·  branch: `claude/intelligent-faraday-96m8un`
 
 ## Uncommitted changes
 ```
@@ -15,6 +15,7 @@ Diff stat:
 
 ## Recent commits
 ```
+9973205 Update anchor session state checkpoint
 4c69d5f Update anchor session state checkpoint
 e79b6a1 Add anchor session state checkpoint
 9384681 Add loading screen, branded PWA icons and title
@@ -22,7 +23,6 @@ e79b6a1 Add anchor session state checkpoint
 0bb2c79 Fix base href for GitHub Pages
 980dc7f Rebuild for jsDelivr base href
 81dda1d Add Pages workflow
-6fb718c trigger pages rebuild
 ```
 
 ## Resume
