@@ -67,6 +67,28 @@
       border-radius: 50%;
       animation: yds-spin 1s linear infinite;
     }
+    #app-loader .problem {
+      margin-top: 24px;
+      padding: 0 32px;
+      max-width: 320px;
+      text-align: center;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    #app-loader .problem[hidden] {
+      display: none;
+    }
+    #app-loader button {
+      margin-top: 12px;
+      padding: 10px 24px;
+      border: 0;
+      border-radius: 10px;
+      background: #f5b301;
+      color: #081a48;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
     @keyframes yds-spin {
       to { transform: rotate(360deg); }
     }
@@ -78,15 +100,41 @@
     <div class="title">YDS Master Pro</div>
     <div class="sub">Yükleniyor, lütfen bekleyin...</div>
     <div class="spinner"></div>
+    <div class="problem" role="alert" hidden>
+      <div class="problem-text"></div>
+      <button type="button" onclick="location.reload()">Yeniden dene</button>
+    </div>
   </div>
 
   <script>
     (function () {
       var loader = document.getElementById('app-loader');
       var hidden = false;
+      var started = false;
+
+      function showProblem(text) {
+        if (started || hidden || !loader) return;
+        loader.querySelector('.problem-text').textContent = text;
+        loader.querySelector('.problem').hidden = false;
+      }
+      var slowTimer = setTimeout(function () {
+        showProblem('Yükleme beklenenden uzun sürüyor. İnternet bağlantınızı kontrol edin.');
+      }, 30000);
+      function failed() {
+        if (started || !loader) return;
+        loader.querySelector('.spinner').style.display = 'none';
+        loader.querySelector('.sub').style.display = 'none';
+        showProblem('Uygulama yüklenemedi. İnternet bağlantınızı kontrol edip yeniden deneyin.');
+      }
+      window.addEventListener('error', function (event) {
+        if (event.target && event.target.tagName === 'SCRIPT') failed();
+      }, true);
+      window.addEventListener('unhandledrejection', failed);
+
       function hideLoader() {
         if (hidden || !loader) return;
         hidden = true;
+        clearTimeout(slowTimer);
         loader.style.opacity = '0';
         setTimeout(function () {
           if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
@@ -94,6 +142,7 @@
       }
       var observer = new MutationObserver(function () {
         if (document.querySelector('flutter-view') || document.querySelector('flt-glass-pane')) {
+          started = true;
           setTimeout(hideLoader, 700);
           observer.disconnect();
         }
