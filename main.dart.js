@@ -99579,10 +99579,11 @@ s=1
 break
 case 1:return A.O(q,r)}})
 return A.P($async$Fx,r)},
-a4W(){var s,r=3888e9,q=A.c1(this.a.a.i(0,"yds_target_exam_date"))
-if(q==null)return new A.dm(Date.now(),0,!1).uX(r)
-s=A.aNX(q)
-return s==null?new A.dm(Date.now(),0,!1).uX(r):s},
+a4W(){var s,r,p,q=A.c1(this.a.a.i(0,"yds_target_exam_date"));
+if(q!=null){s=A.aNX(q);if(s!=null)return s}
+r=[[2027,3,28],[2027,11,21]];
+for(p=0;p<r.length;++p){s=new Date(r[p][0],r[p][1]-1,r[p][2],23,59,59).valueOf();if(s>=Date.now())break}
+return new A.dm(s,0,!1)},
 F9(){var s=this.a.un("yds_mistake_questions")
 if(s==null)s=A.b([],t.s)
 return A.hf(s,A.U(s).c)},
@@ -101213,7 +101214,7 @@ q=a3?B.N:B.j
 p=A.S(16)
 o=A.aT(a3?B.J:B.K,1)
 n=A.a0(e,B.Or,B.h,e,e,new A.Z(A.E(31,B.e.l()>>>16&255,B.e.l()>>>8&255,B.e.l()&255),e,e,A.S(12),e,e,B.n),e,e,e,e,B.bO,e,e,e)
-m=A.J(a4>0?"2026 YDS/2 S\u0131nav\u0131na "+a4+" G\xfcn Kald\u0131":"S\u0131nav G\xfcn\xfc Geldi!",e,e,e,e,B.ie,e,e)
+m=A.J(a2.a>Date.now()?(a4>0?A.t_(a2)+" YDS/"+(A.ai7(a2)<7?1:2)+" S\u0131nav\u0131na "+a4+" G\xfcn Kald\u0131":"S\u0131nav G\xfcn\xfc Geldi!"):"YDS S\u0131nav\u0131na Haz\u0131rl\u0131k",e,e,e,e,B.ie,e,e)
 l=f.HN(a1)
 s=A.a0(e,A.ab(A.b([n,B.cz,A.aN(A.au(A.b([m,B.Ed,A.J("Hedefin: "+s+" Puan ("+l+")",e,e,e,e,A.aO(e,e,a3?B.bC:B.bk,e,e,e,e,e,e,e,e,12,e,e,e,e,e,!0,e,e,e,e,e,e,e,e),e,e)],r),B.y,B.k,B.f),1,e),A.rN(B.acg,new A.abe(f,a9,b0,a1),A.ov(e,e,e,e,e,e,e,e,e,e,e,e,B.rm,e,new A.bx(A.S(8),B.v),e,e,e,e,e))],r),B.l,B.k,B.f,0,e),B.h,e,e,new A.Z(q,e,o,p,e,e,B.n),e,e,e,B.re,B.Q,e,e,e)
 q=a3?B.N:B.j
